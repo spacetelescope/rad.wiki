@@ -22,5 +22,5 @@ If either workflow fails, troubleshooting and manual cleanup will be required.
 
 After the two workflows successfully complete, confirm that the new release appears on PyPI here:
 
-https://pypi.org/project/rad/#history
+https://pypi.org/project/romanad/#history
 
